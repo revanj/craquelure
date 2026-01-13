@@ -1,0 +1,900 @@
+[background arg="res://style/prologue.png" fade="0.0"]
+camilleSilavongHoward: She is coming.
+camilleSilavongHoward: Why is she early? Okay, security department, at your posts.
+security: Everyone is at their posts.
+camilleSilavongHoward: Good.
+camilleSilavongHoward: Education department, get your children below 12 years old or shorter than 5’0 in those activity rooms and ask them to keep silent.
+camilleSilavongHoward: She hates children.
+Roger that.
+camilleSilavongHoward: Curation Department, did you have her ready?
+Who is she?
+camilleSilavongHoward: Are you out of your mind? The curator of the special exhibition, Dr. Damrongrat.
+Oh, oh, oh! She is here.
+camilleSilavongHoward: Okay, then you should let her go with the development department. If you cannot find them, they should be with Mr. Howard to assist him with his collection for sale.
+camilleSilavongHoward: Visitor Services, get your Macallan 18 ready.
+Her assistant asked us to prepare apple cider today.
+camilleSilavongHoward: Since when has she been drinking apple cider?
+No idea. She has a heart problem, I guess?
+baiLiu: What about me?
+camilleSilavongHoward: Who are you?
+baiLiu: Bai, Inventory Department.
+camilleSilavongHoward: Just stand by in case we need extra help.
+baiLiu: But I should move the last exhibition’s artworks to the other warehouse.
+camilleSilavongHoward: We have no time for the last exhibition,  everybody, go back to work!
+[wait time="1.0"]
+join michelleHo (default) center [animation="Slide In Up"]
+michelleHo (default): I never thought I was the chosen one. But I am.
+michelleHo (default): My mother runs the only industrial finishing supply company in our country. My father is a money player. He always wins.
+michelleHo: I inherited the best of both of their intelligence. I play with money, and I am an expert at surface finishing. Therefore, I combine my two interests into one profession.
+michelleHo: —I study fine art.
+leave michelleHo [animation="Slide Out Down"]
+[wait time="1.0"]
+[background arg="res://style/museumFront.png" fade="3.0" transition="Simple Fade"]
+label 5:30 Museum Gate
+location: 5\:30 Museum Gate
+join michelleHo (glassesAngry) center [animation="Bounce In"]
+michelleHo (glassesAngry): I told you that I don’t have my ID with me. My bag was not with me!
+security: Whatever excuse you made, I cannot let you in unless you are on my list. Also, you need to take off your sunglasses to verify your ID.
+michelleHo (glassesAngry): Listen, you should know you are lucky I don’t have my Birkin with me now because I just used my Birkin to smash a guy at an auction house. A very important guy, an art collector!
+security: Are you threatening me, madam?
+michelleHo (glassesAngry): Yes! And you start this first. How dare you ask me to take off my sunglasses? I just did eye Botox this morning!
+security: … Madam, I need you to back off.
+michelleHo (glassesAngry): Ugh!! Today is the worst!
+michelleHo (glassesAngry): First, the incident at the auction house, then I was given a good telling-off by Mom because of the incident.
+michelleHo (glassesAngry): And now I'm being stopped by security from going in because my brikin is left in the incident!!! That man is such a blow-off!
+michelleHo (glasses): I should have hit him with my Jimmy Choo high heels.
+security: Whatever you say, madam, you have to leave right now.
+camilleSilavongHoward: There is no need.
+update michelleHo left
+join camilleSilavongHoward (angry) right
+security: Ms. Howard!
+camilleSilavongHoward (angry): My name is Camille Silavong Howard, from the National Fine Art Museum. Miss Ho, my apologies for the mistake. Your mother’s name was on the guest list instead of yours.
+michelleHo (glasses): Hello, Ms. Howard. My mother had an urgent matter come up this afternoon and informed me that I would attend the opening reception on her behalf. I hope this hasn’t caused trouble.
+camilleSilavongHoward (script): Not at all. Madam Ho is always occupied with important affairs.
+camilleSilavongHoward (script): We are very grateful that she still keeps our museum in mind. Having you attend in her place is already an honor for us.
+camilleSilavongHoward: Call me Camille.
+michelleHo (glasses): To be honest, I’ve really been looking forward to this opening. I’m a devoted art lover and a huge fan of Dr. Damrongrat.
+camilleSilavongHoward (script): That’s wonderful. She is the curator of this special exhibition and an expert on Fork Worge. You’ll meet her soon.
+camilleSilavongHoward: Please, follow me inside.
+leave --All-- [animation="Fade Out Down"]
+[wait time="1.0"]
+[background arg="res://style/sp1.png" fade="0.0"]
+label 5:40 Exhibition Gallery
+location: 5\:40 Exhibition Gallery
+join camilleSilavongHoward (script) right [animation="Bounce In"]
+camilleSilavongHoward: We’re in the final stages of preparation. The opening begins promptly at 6\:30.
+join michelleHo (default) left [animation="Bounce In"]
+michelleHo (Happy): May I take a look at the Special Exhibition Gallery first?
+camilleSilavongHoward: Of course. Only half of the gallery is open at the moment, though. I hope you wouldn’t mind.
+leave --All-- [animation="Bounce Out"]
+label SP1
+# point and click
+- Curator Note
+	join michelleHo center
+	michelleHo (default): Fork Worge was a British artist. In his early years, he encountered Symbolism in France from 1900 to 1910.
+	michelleHo (default): Later, in 1920, he followed the French army to the Laos colony, where he left numerous scattered works and illegitimate children.
+	michelleHo (default): During World War II, he fled to the mountains of northern Thailand, partnered with a woman from Chiang Mai, joined the Seri Thai anti-Japanese movement, and created a large number of propaganda posters and military maps.
+	michelleHo (sad): After the war, he died in Thailand.
+	leave --All-- [animation="Bounce Out"]
+	jump SP1
+- "The Wheel of Fortune, the Death of the Saint"
+	join michelleHo (default) center
+	michelleHo (default): Fork Worge studied at Paris, where he got in touch with Symbolism.
+	michelleHo: Symbolism was a late 19th-century art movement of French and Belgian.
+	michelleHo: A symblist artist uses visible form to deliver invisible meaning. The surface is merely the entry point. The true value lies in the symbolic capital underneath.
+	michelleHo: Symblists resisted realism, which was previousely popular, and instead built an aesthetics by emotion, dream and myth. Their artworks weren’t designed to describe the world but to signal the inner weather of the artists' mind.
+	michelleHo: This painting borrow the characters of greek myths or christian stories, without showing what is going on between these characters. But showing what Fork Worge wishes for his fantasies, his perception of afterlife.
+	michelleHo (sad): It's a sad painting.
+	leave --All-- [animation="Bounce Out"]
+	jump SP1
+- "Boat on the Mekong "
+	join michelleHo center
+	michelleHo (angry): I don't like this painting, and neither should you.
+	michelleHo (default): This is his work in colonial aesthetics.
+	michelleHo: Colonial aesthetics works hand in hand with orientalism, which fabricates the East as mystical, passive, or exotic to justify Western control.
+	michelleHo: Artists under imperial influence often produced images that transformed domination into picturesque scenery, masking structural violence with beauty.
+	michelleHo (angry): Picasso did that, Matisse did that, Delacroix did that, and the most publicly emblematic one, Gauguin.
+	leave --All--
+	jump SP1
+- "Fear from Freedom"
+	join michelleHo center
+	michelleHo: This is one of the most influencial works of Fork Worge. It was created after WW2.
+	michelleHo: The global trauma WW2 catalyzed the biggest leap in art. It reset existing aesthetic and value structures. Artists who participated in the war, including Fork Worge, witnessed everything.
+	michelleHo: They use their paint brushes attempting to construct new perceptual models for a world that had fallen out of order.
+	michelleHo:  The violence of war forced artists to abandon traditions and turn instead toward abstraction, fragmentation, irrationality, and intensely bodily modes of expression.
+	michelleHo: I hate to say this. But if colonization brings modernity, then WW2 brings the modern art.
+	leave --All--
+	jump SP1
+- Catalogue Raisonné
+	join michelleHo center
+	michelleHo: This book is about my fist’s thickness. It documents so many Fork Worge's artworks.
+	leave --All--
+	jump SP1
+- Blocking
+	join michelleHo center [animation="Bounce In"]
+	michelleHo: This part of the exhibition space was blocked.
+	michelleHo: I’m so excited. I can’t wait to see the other half of the exhibition.
+	leave --All--
+	jump SP1
+- Finished Inspect Special Exhibition Gallery.
+	jump end of SP1
+label end of SP1
+join michelleHo left
+join camilleSilavongHoward right
+camilleSilavongHoward (script): I see you’ve noticed that thick book.
+michelleHo (default): Yes. It’s different from other artist monographs. It is much thicker, and the content doesn’t flow like a typical art book. It feels more like an inventory list.
+michelleHo: Some entries include short notes\: some from the artist, some from the artist’s relatives, some from Dr. Damrongrat.
+camilleSilavongHoward: Exactly. This book isn’t meant for the general public. It’s a Catalogue Raisonné.
+michelleHo (default): What is a Catalogue Raisonné?
+camilleSilavongHoward (script): It is an authoritative reference for authentication, usually compiled with the help of the artist’s relatives or scholars.
+camilleSilavongHoward: These brief notes are excerpts from letters, journals, or scholarly interpretations. A Catalogue Raisonné can authenticate a work and even influence its price.
+camilleSilavongHoward (script): Wealthy collectors rely heavily on such books to manage art assets. Buying a work not recorded in it is risky.
+michelleHo (default): What risk?
+camilleSilavongHoward (angry): The risk of buying a forgery.
+camilleSilavongHoward (script): My ex-husbands bought a forged piece, became furious, and died of a sudden heart attack.
+michelleHo (sad): My condolences… But some works in the book don’t have photos.
+camilleSilavongHoward (angry): That’s because those works are mentioned only in letters, but the originals are still missing. If the originals are found, they would become extremely valuable assets.
+michelleHo (default): Then, couldn’t someone forge paintings or even forge letters?
+camilleSilavongHoward: Your concern is valid. Forgery is rampant because there is so much profit. Some notorious museums have been found to exhibit up to sixty percent of forged works.
+camilleSilavongHoward (script): But rest assured. Our museum is known for backing up with rigorous scholarship and trustworthy collectors.
+camilleSilavongHoward: Dr. Damrongrat has devoted her life to Fork Worge.
+camilleSilavongHoward: And this exhibition’s collector, William Howard, is the largest collector of his work.
+camilleSilavongHoward: Speaking with them later will ease your worries.
+michelleHo (default): William Howard… that name sounds familiar.
+camilleSilavongHoward (script): Yes. He is my current husband.
+michelleHo (default): I see… (So Camille has a very interesting past.)
+drDamrongrat: Michelle!
+leave camilleSilavongHoward
+leave michelleHo
+join drDamrongrat (script) center [animation="Bounce In"]
+michelleHo (default): Auntie Damrongrat!
+drDamrongrat (happy): My sweet girl, look at you! You’ve grown so much. I’ve been waiting all day to see you once I heard you would be here.
+michelleHo: Ever since you left my mother’s research station, I haven’t seen you.
+drDamrongrat (script): Time flies. Back then, I was just a doctoral student studying the glossy coatings Fork Worge used. You were always curious, following me around, asking about each coating.
+michelleHo (default): I miss those days. You’re the reason I became obsessed with Fork Worge. When I heard you curated this show, I begged my mother to bring me, even though she almost refused. But she was so busy today, so I got lucky to come here by myself.
+update drDamrongrat left
+join camilleSilavongHoward (script) right [animation="Bounce In"]
+camilleSilavongHoward (script): Miss Ho, would you like something to drink? Your mother’s assistant informed us earlier, and we have apple cider ready for you in the lounge.
+michelleHo (default): Apple cider is my favorite—delicious and good for the arteries.
+drDamrongrat (happy): I certainly remember that. Let’s go, then. Bai, remember to move that oil painting into the special exhibition room.
+leave camilleSilavongHoward [animation="Bounce Out"]
+join baiLiu right [animation="Bounce In"]
+baiLiu: Though I'd rather not set foot on the stage of capitalism's freak show again, since Dr Damrongrat has put it so...
+michelleHo: Who is he?
+drDamrongrat (happy): That’s Bai Liu, in charge of inventory and art handling. Though he can be a bit peculiar, his assistance proved invaluable for this special exhibition. He is a highly professional and conscientious young man.
+leave baiLiu
+join camilleSilavongHoward (script) right
+camilleSilavongHoward: Indeed. He's a remarkably gifted young man. Though he's only been working here a short while, no one knows our collection better than he does—not even me.
+leave --All--
+[wait time="2.0"]
+[background arg="res://style/member.png" fade="0.0"]
+label 6:00 Members’ Lounge
+location: 6\:00 Members’ Lounge
+join drDamrongrat right
+join michelleHo left
+michelleHo: Auntie Damrongrat, I saw part of the exhibition. I have two questions.
+drDamrongrat: You’re as sharp as ever. Go ahead.
+michelleHo (default): Why are so many works only mentioned in letters, but the originals are missing? And why are many exhibited works today not included in the Catalogue Raisonné?
+drDamrongrat (happy): You hit the key point. Most of Fork Worge’s missing works are from the colonial period.
+drDamrongrat (script): There are two reasons\: First, he moved from place to place a lot due to political instability in Laos at the time, and many works were lost during relocation.
+drDamrongrat (script): Second, his private life in the colonies was chaotic. He gifted artworks to lovers and sex workers as presents or as payment. 
+drDamrongrat (script): I estimate that at least half his works are still missing. I’ve spent my life searching for them. This brings us to the second question\: the pieces in this exhibition are all new discoveries found by me and collector William Howard in the past five years.
+drDamrongrat (script): My Catalogue Raisonné was written five years ago, before these surfaced.
+michelleHo (default): After this debut, their prices will skyrocket. I wish my mother could invest in Fork Worge. Maybe I can ask Mr. Howard to sell me a piece!
+drDamrongrat (fear): William is… a shrewd collector. He doesn’t let go of artworks with appreciation potential easily. Ms. Howard knows this well.
+leave michelleHo
+join drDamrongrat left
+join camilleSilavongHoward (angry) right
+camilleSilavongHoward (angry): Indeed! He is relentless. When he desires a piece, he never lets anyone else have it.
+camilleSilavongHoward (script): That persistence won me over, too. I divorced my ex-husband and married him. My poor ex, heartbroken to death, left all his fortune to me.
+michelleHo: …How many ex-husbands does she have?
+drDamrongrat (script): (*phone rings*)Alright, I understand. I’ll be right there… Seems the gallery still needs me. I’ll see you in half an hour.
+leave drDamrongrat
+update camilleSilavongHoward (angry) left [animation="Bounce"]
+camilleSilavongHoward (angry): Strange, my phone is ringing too. It’s for you, Miss Ho.
+join michelleHo right
+michelleHo: It looks like my bag was here. I will be right back.
+leave --All--
+[wait time="1.0"]
+[background arg="res://style/museumFront.png" fade="0.0"]
+label 6:05 Parking Lot
+location: 6\:05 Parking Lot
+driver: Here is your bag. Inside are your phone and ID. If you need anything, call me. I’ll wait in the car.
+join michelleHo (glasses) center
+michelleHo: Wait! Take a photo of me in front of the museum.
+driver: Sure.
+michelleHo: Making sure to get both me and my car.
+driver: There you go. Take a look at it, Miss Ho.
+michelleHo: The photo is cute, though the truck blocked the scenery…wait here, I will go and ask if someone can move it.
+michelleHo: Oh!
+update michelleHo left
+join baiLiu right
+baiLiu: …Be careful.
+michelleHo (glasses): On closer look, he's very good-looking.
+michelleHo: Are you the one driving this truck? Could you move it? It blocks the scenery, ruins the natural atmosphere of my photo. Please move your truck.
+baiLiu: I'm the one responsible for driving this truck, but I'd rather not get involved with you. So I'm afraid I must decline your request.
+michelleHo (glassesAngry): What a hostile man.
+baiLiu: You are a young lady who knows little of the world, perhaps unaware even of what hierarchy means. But I must remind you\: the museum's scenery may appear beautiful, but it is a grotesque spectacle staged by vile European colonisers.
+baiLiu: They plundered cultural heritage from across the globe, imprisoning it within white cubes where only those who pay may view it, and only those who pay dearly may possess it. Yet these cultural treasures rightfully belong to the People.
+baiLiu: If you merely feast your eyes on superficial beauty and indulge in capitalism's sugar-coated bullets, you shall one day be consumed by them. Money, you see, is a substance that breeds addiction.
+michelleHo (glasses): Ah! It’s a museum truck. Fascinating!  Good heavens, I've never seen a museum truck before! I will just take a selfie in front of the truck.
+baiLiu: …Hmph... Naive capitalist buds, never mind what I said.
+leave baiLiu [animation="Bounce Out"]
+update michelleHo center
+michelleHo (glasses): I feel a bit contrived taking a selfie in front of it. Let’s see…The interior of this truck is very tranquil, with so many wrapped-up artworks. I'll just sit in the truck. I want myself to look just like those arts.
+michelleHo (glasses): This composition violates the golden ratio. I will put the truck on the far right, put my Cadirrac on the left, and avoid photographing the driver.
+michelleHo (glasses): Alright, fifty shots should be enough.
+celina: Miss, I finally reached you.
+michelleHo: This is my assistant, Celina. She is sick today, but she needs to be with me 24 hours, so I asked her to stay on the line.
+celina: Miss, it seems the man who offended you earlier today will also attend the opening.
+michelleHo (glassesAngry): Oh yeah? Does he want me to beat him up again?
+celina: No! His assistant messaged me at 5\:30 pm. He felt bad about the conflict and wants to apologize. He wants to meet you in the special exhibition room to discuss the auction piece.
+michelleHo (glassesAngry): Fine. The opening is about to start anyway. I’ll head to the special exhibition room.
+leave --All--
+[wait time="1.0"]
+[background arg="res://style/black.jpg" fade="0.0"]
+label 6:15  Special Exhibition Gallery
+location: 6\:15  Special Exhibition Gallery
+michelleHo (angry): Why is it so dark? Ugh! And what is that smell? Someone must spill a whole bottle of turpentine to smell this sharp.
+michelleHo (angry): It also smells so... rusty. Terrible!
+michelleHo (angry): Where is the light switch?
+michelleHo (default): —Ah, here.
+[background arg="res://style/sp2.png" fade="0.0"]
+Howard sat on the floor, leaning against the sculpture's base. \
+The sculpture's arms stretched wide, as if reaching to embrace him. \
+Bloodstains covered the lower half of the sculpture.
+A handkerchief lay near the body, stained crimson. \
+The head bore severe injuries, and blood flowed across the floor.
+join michelleHo center [animation="Fade In"]
+michelleHo (fear): This man… this man is—
+michelleHo (fear): Isn’t this the man I hit earlier today???
+michelleHo (fear): His body was cold, and there was no breath from his nostrils. He was dead.
+leave michelleHo
+join allisonTan (angry) left
+join baiLiu right
+allisonTan: Aaaaaaaaaah! Murder!
+baiLiu: What's going on? Who's screaming?
+baiLiu: Is this... William Howard?
+allisonTan: Did you kill Mr. Howard??? I’m calling the police!!!!!
+michelleHo (fear): That’s Mr. Howard?? Sh*t!
+baiLiu: ...Did you take care of this guy?
+allisonTan (angry): Mr. Howard is dead! Someone please! Help!
+leave --All--
+join michelleHo (angry) center
+michelleHo (angry): Shut the f up! Call them if you want. But don’t think you can catch me.
+michelleHo: If anything happens to me, my assistant will dispatch five helicopters within five minutes to extract me. If it's proven I'm innocent, you'll all pay dearly!
+leave --All--
+join allisonTan (script) center
+allisonTan (script): Oh…oh..............
+leave allisonTan
+join michelleHo center
+michelleHo (default): She called the police. Then she fainted.
+michelleHo (fear): Given the current situation, things just went so wrong.
+michelleHo (fear): This guy... the one I once beat up... turns out to be William Howard.
+michelleHo (fear): And now he's dead. I have a bad feeling about this.
+michelleHo (fear): Very, very bad.
+leave --All--
+join baiLiu center
+baiLiu: You, you look like nothing more than a spoiled rich girl, but you've got some real guts.
+baiLiu: The biggest bourgeois in the art world just ended up dead at your feet.
+update baiLiu left
+join michelleHo (angry) right
+michelleHo (angry): Same to you. Seeing him dead, you still have the leisure to crack jokes.
+baiLiu: Hmph, the death of such a bloodsucker isn't worth my panic.
+baiLiu: I'm generous enough not to even fire celebratory salutes.
+baiLiu: I only regret that he died too happily, embraced by his own artworks. One might almost think he became part of the art himself.
+michelleHo (default): So you have something going on with him？
+baiLiu: You’d better worry about yourself first. The police will be here any minute
+baiLiu: If you've gone to such extremes because you share my ideals, I admire your courage, but you won't escape prison.
+baiLiu: Once inside, your body will be claimed by the authorities, stripped of all personal freedom, and turned into a slave for production. This is far too reckless.
+baiLiu: Anyway, I'll take her to the lounge. I didn't see anything, so you're on your own.
+leave baiLiu
+update michelleHo center
+michelleHo (default): He just walked off like an airy jellyfish.
+michelleHo (default): But for some reason, those inexplicable words calmed me...
+michelleHo (fear): There was still time before the police arrived, and I had to race against the clock to examine the scene!
+leave --All--
+[wait time="1.0"]
+[background fade="0.0"]
+Placeholder\: search begin pointandclick （player can click to take photos of items）
+# search begin pointandclick （player can click to take photos of items）
+[wait time="1.0"]
+[background arg="res://style/member.png" fade="0.0"]
+label 6:30  Members’ Lounge
+location: 6\:30  Members’ Lounge
+police: The deceased is William Howard, a well-known British art collector. The body shows signs of extensive beating and restraint. The cause of death is a heavy blow to the head.
+police: His watch stopped at approximately 5\:30. The estimated time of death is between 4\:00 and 6\:00 p.m.
+police: Preliminary toxicology shows traces of fast-acting antihypertensives, insulin for diabetes, and sedatives. His meal contains no sedatives…
+police: Oh, crap. It’s now an international case. This will be a big trouble.
+police: All of you will be questioned one by one! Everyone else remains where you are.
+police: Miss Ho, as the first person to discover the body, tell me what you saw.
+join michelleHo (fear) center
+michelleHo (fear): I arrived at the museum at 5\:30. My bag had been left at the auction house, so security stopped me at the entrance.
+michelleHo: I argued with the guard for a while until Camille came and resolved it. After that, I visited the special exhibition room with Camille.
+michelleHo: I did not enter the area where the crime later happened because half of the gallery was roped off at the time.
+michelleHo (default): Then I met Dr. Damrongrat, and the three of us had a short chat in the members’ lounge. Later, my driver called Camille to say that my bag had arrived, so I went outside to get it.
+michelleHo (default): Around 6\:10, I received a message from my assistant. She told me that his PR, Allison Tan, had sent her a text at 5\:30 asking to arrange a private meeting with me in the special exhibition room.
+michelleHo (fear): When I got there, the lights were off. I tried to find the switch, and the moment I turned the lights on, I saw that he was dead.
+police: And what exactly were you supposed to discuss?
+michelleHo (angry): Hmph. I don’t want to answer that. Ask his PR. Wouldn’t she know better than I do?
+leave michelleHo
+join allisonTan center
+allisonTan (script): At 5\:25, I received a text saying Mr. Howard wanted to meet Miss Ho alone to apologize. They had a very serious conflict at the 3 p.m. auction. They…
+allisonTan (script): They fought over the right to buy an art piece, and things turned physical. Both of them were asked to leave.
+leave allisonTan
+join drDamrongrat center
+drDamrongrat (script): So that explains why Howard arrived much earlier than planned. That must be because the auction ended early.
+police: The 5\:25 text means Howard was still alive at that time, and his watch stopped at 5\:30. So he must have died sometime between 5\:30 and the time the body was discovered…
+police: Roughly within that fifty-minute window. Did anyone see him before that?
+drDamrongrat (script): I met with him in the special exhibition room around 4 to discuss exhibition details further. Then Camille came and asked us to go to the lounge for afternoon tea.
+drDamrongrat (script): After tea, he said he felt dizzy and drew the curtains in the lounge to take a nap. Camille and I left him there alone.
+drDamrongrat (script): After that, I went back to the special exhibition room with Bai to move artworks, and I did not see him again. At some point, I also spent some time in the lounge talking with Michelle, but by then, Howard was no longer there.
+leave drDamrongrat
+join camilleSilavongHoward (angry) center
+camilleSilavongHoward (angry): So it was you who beat my husband, Miss Ho… I got a call from him a little after 3 pm. He sounded furious—someone at the auction had mouthed off at him and even hit him,and he felt very humiliated.
+camilleSilavongHoward (angry): I only saw him when he arrived at the door and then again at afternoon tea. Tonight’s opening is very important, with collectors reserving works, so I was busy all afternoon.
+camilleSilavongHoward (angry): During the preparation period for this exhibition, we mostly worked separately.He stayed with the development department to review sales contracts and such with potential buyers.
+camilleSilavongHoward: Later, around 5\:30, I received a call from Madam Ho’s assistant saying Miss Ho will attend instead, and she will be early.
+camilleSilavongHoward (script): So I asked our development team to find my husband and Dr. Damrongrat, but it seems he did not show up. I then personally received Miss Ho. After that, Dr. Damrongrat, Miss Ho, and I drank some apple cider in the lounge around 6\:00.
+camilleSilavongHoward: Then Dr. Damrongrat got a phone call and went back to deal with exhibition matters. I received another call, from Miss Ho’s driver, asking her to come outside the museum, so Miss Ho left on her own.
+leave camilleSilavongHoward
+police: Miss Ho, could you explain what actually happened between you and the victim? Why did you hit him?
+join michelleHo (angry) center
+michelleHo: Because he snatched the artwork that should have been mine at the auction, and insulted me. He said a “little brat whose body hair hasn’t even grown in” had no business attending an auction.
+michelleHo (angry): So, to prove I was a strong, capable woman, I hit him hard with my Billkim.
+police: Are you saying the bruises all over the victim’s body were caused by you?
+michelleHo (default): Of course. At the afternoon auction, with this Billkim.This is faux crocodile leather. Regular leather bags are already heavy enough, but the croc pattern is even thicker and sturdier.
+michelleHo: My mom once questioned my decision to carry such an inconvenient bag, but I firmly believed it had unexpected potential.
+michelleHo: Today, beating him up exactly proves my point. Women should always carry heavy bags so they can hit aggressive men anytime.
+michelleHo: Inside the bag were two 3lbs dumbbells I used this morning for Pilates with my friend. Maybe I hit him so hard he got a concussion, and that’s why he later felt dizzy.
+michelleHo (angry): That is the consequence of offending me.
+police: So, after you met him, you had an argument again. Then you lost your temper and pushed Howard toward the sculpture, causing his death. Is that also the consequence of offending you?
+michelleHo (angry): Of course!
+michelleHo (fear): …No, wait! I did not kill him! My assistant can prove it!
+police: Your assistant is on your side. She is very likely to cover for you.
+police: Unless you can provide evidence that you were not the one who pushed him into the sculpture.
+[wait time="1.0"]
+[background fade="0.0"]
+placeholder\: show Crime scene photo of sculpture
+# (Crime scene photo point and click)
+michelleHo (default): Please look closely at this photo. If he had hit the sculpture, there should be blood on the upper part of it. But there is none. That means the sculpture is not the murder weapon.
+police: The wound pattern doesn’t match the sculpture either… which means someone used another blunt object to strike him and then hid it.
+police: Everyone, start checking immediately for any blunt object that could match the head wound.
+police: And you—hand over that dumbbell!
+leave --All--
+[wait time="3.0"]
+police: …I see. There is nothing like that, and the dumbbell does not match. The weapon must be something larger, driven deep into the victim’s skull.
+join michelleHo (default) center
+michelleHo: Thank god…
+update michelleHo left
+join camilleSilavongHoward (angry) right
+camilleSilavongHoward: ..........................................
+michelleHo (sad): I mean, sorry for your loss…
+michelleHo (fear): If this continues, I will remain the prime suspect. I’m not gonna lie, there is a chance that I caused his death.
+michelleHo: If I beat him into a concussion at the auction, and that later turned into a cerebral hemorrhage that killed him, then I…
+allisonTan: Um… may I say something?
+police: What is it?
+leave --All--
+join allisonTan center
+allisonTan (script): I’ve always felt something was off. Howard insisted on meeting Miss Ho alone, but usually, whenever a PR crisis happens, he always has me accompany him. After being beaten that badly by Miss Ho, why would he go alone?
+michelleHo: If he asked to meet me alone, then why did you come at all?
+allisonTan: Because I thought it was strange and felt uneasy, so I decided to come anyway. When I arrived, I found Howard already dead.
+michelleHo: …!
+leave allisonTan
+michelleHo: So… what if that text was not sent by Howard himself, but by the real murderer, who used his phone to send the message to my assistant?
+michelleHo: Officer, please check his------
+- phone’s fingerprints
+The police search Howard’s pocket, find his phone, and notice traces of wiped fingerprints.
+join michelleHo left
+join allisonTan right
+michelleHo (default): It seems someone else used Howard’s phone. He must have been killed before 5\:25, and then the murderer used his phone to text my assistant.
+michelleHo (default): That means anyone who had no physical contact with Howard before that 5\:25 message should not be considered a suspect.
+allisonTan (script): I only came from his office after receiving that text, so it could not be me. Dr. Damrongrat was with Bai. Michelle was stuck outside arguing with security.
+allisonTan (script): The only one without a solid alibi is Camille.
+leave michelleHo
+update allisonTan left
+join camilleSilavongHoward (angry) right
+camilleSilavongHoward (angry): Allison, what exactly are you implying?
+allisonTan (angry): ...
+camilleSilavongHoward (angry): Such a hostile little girl. I thought you were just Howard’s lapdog.
+police: Lapdog? Ms.Tan, what does it mean?
+allisonTan (script): I am Howard’s personal PR. In our industry, clients must not hide anything or sugarcoat the truth. I have to know every detail to perform crisis management, so I know many things about him, and I am responsible for cleaning them up.
+police: Cleaning them up? Please elaborate.
+allisonTan: Is that relevant to the case?
+police: Any information could help. The murderer’s motive may well be buried in these matters.
+allisonTan: …Fine. Howard’s ancestors were not art collectors, as he marketed them, but colonial military officers. His family was stationed in Thailand, Laos, and other Southeast Asian countries.
+allisonTan: They made their fortune by selling cultural relics and artworks acquired through improper channels, then later moved into the mainstream art world.
+allisonTan (angry): His business tactics only grew more extreme\: sometimes he would manipulate rumors to drive down prices, sometimes he would commission forgeries. I often had to “launder” these artworks by various means.
+allisonTan (script): In fact, this exhibition is one of those laundering efforts. Using the prestige of the museum to legitimize the works, and at the same time showcasing them to more collectors to raise their market value.
+leave --All--
+join drDamrongrat center
+drDamrongrat: How can that be… He is the largest collector of Fork Worge! He is considered one of the top art dealers!
+leave drDamrongrat
+join allisonTan (script) center
+allisonTan (script): I understand your feelings. But unfortunately, that is who he really was. Perhaps a show built on such impure intentions ending this way is simply his fate.
+police: If this exhibition is a laundering scheme, then Mrs. Howard must know quite a bit of the inside story.
+leave allisonTan
+join camilleSilavongHoward (angry) center
+camilleSilavongHoward: …Hah. So that is your goal, homewrecker. You pretend to be innocent while feeding information to the police so they’ll suspect me instead.
+camilleSilavongHoward: Don’t let this woman fool you. Yes, he wanted to use this exhibition to raise the profile of his Fork Worge collection, but I knew nothing about laundering works.
+camilleSilavongHoward (script): We are a long-established, reputable museum. Bringing in a shady collector would destroy our name.
+camilleSilavongHoward (script): If Howard were really that suspicious, I wouldn’t have invited Dr. Damrongrat to curate this exhibition. As the scholar of Fork Worge, she would immediately see through any tricks.
+update camilleSilavongHoward (script) right [move_time="0.2"]
+join drDamrongrat (fear) left
+drDamrongrat (fear): At least from the standpoint of authenticity, I do not believe he forged these works. As for maliciously driving down prices, I cannot comment. As I am not an expert in… finance.
+camilleSilavongHoward (angry): You see? Even Dr. Damrongrat says so. In all the years I’ve been married to him, I have never seen him obtain art through shady means in front of me.
+camilleSilavongHoward (script): I know very well that Howard was controversial. He is arrogant, rigid, ruthless in business, and fond of forcing people into extreme choices. Sometimes when I drank wine, I wished he had just died.
+camilleSilavongHoward (script): But he had his charming side, too. You know that very well, don’t you? Otherwise, why would you have had an affair with him, Allison?
+leave drDamrongrat
+join allisonTan (angry) left
+allisonTan: Do you have any evidence? This is slander, Mrs. Howard. Since you are being so ruthless, I will make a wild guess too!
+allisonTan: You have had five ex-husbands, and their inheritance is what made you so wealthy. Who knows if you wanted to kill Howard to inherit his fortune, again?
+camilleSilavongHoward (angry): Excuse me?
+allisonTan (angry): Excuse you!
+camilleSilavongHoward (angry): …Miss Ho, I need you to carry my drink.
+leave --All--
+michelleHo: ...Camille and Allison go physical.
+police: Both of you, Hands off! You are both suspects now! Do not attack each other!
+join michelleHo (fear) center
+michelleHo: But the fact is that his watch was smashed and stopped at about 5\:30. That is the most likely time of death. If he died before 5\:25 and the murderer then sent the text at 5\:25, that would be far too obvious. Unless…
+michelleHo: Unless his phone was taken before he died. He was asleep for a while, wasn’t he?
+leave michelleHo
+join drDamrongrat (script) left
+join camilleSilavongHoward (angry) right
+drDamrongrat: During tea, he did say he felt unwell and wanted to rest in the lounge. Perhaps his head hurt because he had already been hit at the auction.
+camilleSilavongHoward: Maybe William woke up later and went to the special exhibition room, which is why we did not see him in the lounge. Then, because of the dizziness, he slipped and fell in the special exhibition room and died.
+michelleHo: This is bad. At this rate, they’ll pin everything on me. I have to refute them somehow.
+leave --All--
+placeholder for phone
+join michelleHo (default) center
+# (points to phone)
+michelleHo: That is impossible. He must have been killed. Someone else used his phone and wiped the fingerprints.
+police: That part is true. But you look very nervous. Are you just arguing for the sake of it?
+michelleHo (angry): I am not! (How does he know?)
+police: In any case, I will have to take you back to the station for a full interrogation.Unless you can explain another reason why his phone was taken before he died.
+placeholder for sedatives
+# (points to the sedatives)
+michelleHo (default): He was drugged beforehand.
+police: …Explain This.
+leave michelleHo
+join drDamrongrat left
+join camilleSilavongHoward right
+drDamrongrat (script): Come to think of it... Yes. He did say he felt unwell during tea. Could he already have been drugged at that time? Camille prepared the afternoon tea. Does that mean…
+camilleSilavongHoward (angry): Dr. Damrongrat! You too? Are you taking Allison’s side?
+drDamrongrat (happy): I would very much like to believe you are innocent.
+# (points to the  victim report)
+placeholder for victim report
+michelleHo: That seems unlikely. There were no sedatives in the food.
+camilleSilavongHoward (angry): Exactly! And where would I even get sedatives? I am his wife! I know very well—we both slept like we were dead and never needed sleeping pills.
+camilleSilavongHoward (script): His sleeping face is just like his corpse! Peaceful! Artsy! Completely different from when he's awake.
+leave --All--
+join allisonTan (script) center
+allisonTan: .....................................
+leave allisonTan
+join drDamrongrat (fear) center
+drDamrongrat: .....................................
+leave drDamrongrat
+join baiLiu center
+baiLiu: ...
+leave baiLiu
+police: .....................................
+join michelleHo (fear) center
+michelleHo: ...Eww.
+police: Aside from food and drink, is there any other way he could have been drugged?
+update michelleHo left
+join camilleSilavongHoward right
+camilleSilavongHoward: Now that you mention it, he was furious during tea and took his blood pressure medicine. Could the sedatives have been in his hypertension pills?
+police: Where are those pills?
+leave --All--
+[wait time="2.0"]
+police: (Later, the police brings the result of hypertension pills)
+police: The ingredients show nothing unusual.
+join camilleSilavongHoward (angry) left
+camilleSilavongHoward (angry): …How can that be? Where were the sedatives hidden, then…
+join michelleHo (fear) right
+michelleHo: Wait!
+michelleHo: May I see that blood pressure bottle?
+michelleHo: This is strange. I saw an identical bottle somewhere else. Can we confirm?
+# (points at the truck photos)
+placeholder for truck photos
+michelleHo (default): In the museum truck is parked out front. I took a selfie there. This bottle is clearly captured in the photo.
+leave --All--
+police: Someone go check the truck!
+[wait time="2.0"]
+police:  There is another bottle  in the truck.
+police: This bottle has sedatives blended in.
+police: Hmmm...It appears someone drugged Howard and then took his phone. But the murder weapon is still a mystery.
+police: Have you searched inside the truck for the weapon?
+police: They are doing it.  Also, who was driving the truck?
+join baiLiu center
+baiLiu: I was.
+police: This guy looks… very gloomy and overbuilt.
+baiLiu: These muscles come from years of dancing with these arts, in this very museum.
+police: What is that supposed to mean?
+update baiLiu left
+join camilleSilavongHoward (script) right
+camilleSilavongHoward (script): …He is in charge of managing and handling artworks.
+leave camilleSilavongHoward
+update baiLiu center
+police: Tell me exactly what you were doing around 5\:25.
+baiLiu: …I was moving artworks. Unpacking pieces for this exhibition and packing up works from the previous exhibition to move them out.
+baiLiu: In the morning, I brought in all the work. In the afternoon, I moved out everything that was no longer needed.
+baiLiu: There were staff members with me at all times. You should have questioned them already. They can testify.
+baiLiu: I was basically with Dr. Damrongrat the whole time. She decided which Fork Worge works would be shown, so we moved together. Also, when Howard died, she and I were in the truck on the way back to the museum.
+baiLiu: We did not see any corpse. A man like Howard, who believed himself superior to everyone else, would never set foot in that cramped, filthy truck.
+baiLiu: That bottle might just belong to one of us staff. There are many people here, like me, who cannot sleep because of the corruption of capitalism.
+update baiLiu left
+join michelleHo right
+michelleHo: I’ve felt something off about you for a while. You seem to hate the museum, and you clearly hated Howard. When I found the body, you were also very calm about his death. Can you explain that?
+baiLiu: (smokes in silence)
+police: …Say something!
+baiLiu: Hmph. The butcher's cleaver. You kneel before the powerful, and beneath your knees lies the blood of the people!
+baiLiu: If you want to know how Howard died, then the answer is obvious\: he was killed by this cannibalistic system of capitalism.
+baiLiu: He thought he stood at the very top of the pyramid, but he was just an ant on the tip of the tower.
+police: … Can we just take him? I’m so done with this mess.
+baiLiu: A gust of wind caused his fall! The wind of revolution takes him away! He was crushed by the very structure he built. That is capitalism\: it drives every member of the bourgeoisie to self-destruction.
+baiLiu: All of you who treat art as capital will die like this!
+police: Cuff him, now!
+baiLiu: Blow! The wind of revolution, the wind of freedom!
+michelleHo (default): I am not a Marxist, but it sounds like you have plenty of motive to kill him.
+baiLiu: You—
+michelleHo: If you hate this place and everything it represents so much, why work here at all? If you despise museums as instruments of power, you must have a very good reason to stay.
+baiLiu: …I did not expect you to be so interested in me that you would question me in front of this pack of the capital’s watchdog instead of defending yourself.
+baiLiu: It seems I cannot avoid questioning now. In that case, it does not matter if I tell you.
+baiLiu: I am an art thief. I steal artworks and return them to where they truly belong. But you will never catch me. I steal from colonial countries and am protected by the laws of colonized ones, which want their stolen artifacts back.
+baiLiu: In this country, I have not made a move yet. No one can convict me.
+leave michelleHo
+update baiLiu right
+join drDamrongrat left
+drDamrongrat (script): Bai… so you are the famous “phantom art thief”…
+baiLiu: I have heard plenty about Howard’s improper methods of collecting. I planned to steal his loot and return it to its owners in Thailand and Laos. I just did not expect him to die before I could act.
+baiLiu: Naturally, his hoard will now drift again in another round of asset struggles.
+baiLiu: When I was moving the artworks, I originally intended to strike. But I never had the chance to work alone, let alone kill anyone. Even my one chance to be alone was interrupted by you, wasn’t it?
+leave baiLiu
+leave drDamrongrat
+join michelleHo (default) center
+michelleHo (default): Ah, when I went to get my bag…
+michelleHo (fear): So it really wasn't you.
+police: The truck search is complete. No murder weapon. So the truck is largely unrelated to the killing. This is getting difficult.
+michelleHo (fear): …I need to see the special exhibition room.
+leave --All--
+[wait time="1.0"]
+[background arg="res://style/sp2.png" fade="0.0"]
+label 7:30  Special Exhibition Room
+location: 7\:30  Special Exhibition Room
+# Search begin
+# Inspect the deceased
+placeholder for inspect the deceased
+There are smears of oil paint on the victim’s clothes.
+join michelleHo center
+michelleHo (fear): Why is there oil paint on the victim’s body? 
+police: He probably bumped against the paintings. There are so many paintings scattered on the floor. Maybe the murderer and victim struggled, and his body slammed into the paintings multiple times.
+michelleHo (default): I’ve wanted to say this for a while, but explaining it to a non-professional like you is pointless.
+police: (the police squeezed his fist) 
+michelleHo (default): If these were authentic works by Fork Worge, the paint would have dried long ago, so there should not be any fresh paint. That means the paint on him must have come from an oil painting that was made very recently.
+michelleHo: And I remember that when I first found the body, I smelled a sharp, stinging scent of turpentine. Turpentine is a medium used in oil painting.
+michelleHo: Someone was painting in the special exhibition room.
+leave --All--
+# (Inspect Destroyed works) Find works on/not on the Catalogue Raisonné. 
+Placeholder for minigame\: Inspect Destroyed works Find works on/not on the Catalogue Raisonné. 
+join michelleHo center
+michelleHo: All the damaged works at the crime scene, except the one used on the promotional poster, are not recorded in the Catalogue Raisonné. What a coincidence.
+michelleHo (fear): Works that do not appear in the catalogue can be authentic or fake. So why were they the ones destroyed?
+michelleHo (default): Auntie Damrongrat, I’ve wanted to ask from the very beginning. You see, all the destroyed works are the ones not in the Catalogue Raisonné.
+join drDamrongrat (happy) left
+join michelleHo right
+drDamrongrat (happy): Ah… you’re right. That is intriguing…
+michelleHo: You are the expert on this artist, and this Catalogue Raisonné is your authoritative work. When you compiled it, how did you decide which works to include?
+drDamrongrat (script): I only include works I am certain about. This catalogue is not the result of my efforts alone. Before compiling it, I consulted many other experts and, of course, Howard himself, since he owns the largest collection of Fork Worge.
+drDamrongrat: Fork Worge is a nationally renowned artist. During the colonial period, his “exotic” style, which appropriated local imagery, deeply captivated European audiences.
+drDamrongrat: European art dealers knew that the works of dead artists sell for higher prices, so rumor says that when French and English settlers returned to Southeast Asia after World War II, some dealers used all kinds of cruel methods to drive him to his suicide.
+drDamrongrat (script): Before he died, he left behind a huge number of letters, diaries, exhibition records, and receipts from the colonial government and art dealers. If textual evidence can be matched to a specific painting, we can confirm the work as authentic.
+drDamrongrat (happy): Even so, many works described in the textual materials still cannot be matched to existing paintings, and many paintings claimed to be his have no traceable origin at all.
+drDamrongrat (script): That is why I did not include them in the Catalogue Raisonné. But that does not mean they are 100% fake.
+michelleHo (fear): Then these paintings are… suspicious. And it is basically certain that they were deliberately destroyed.
+michelleHo (default): If it were just random impacts, there would be no such selective damage only to works not listed in the catalogue.
+leave --All--
+place holder for that one destroyed painting on the poster in the Catalogue Raisonné.
+# (That one destroyed painting on the poster in the Catalogue Raisonné) 
+join michelleHo center
+michelleHo: There is still one painting at the scene that is in the catalogue and has been destroyed. And doesn’t it seem odd that the smears of the paint on the victim’s body appear to match the colors on this painting?
+michelleHo: The question is\: how exactly do they match?
+leave --All--
+# (Paint–corpse overlay interface) Turn the dead body around to match the position of the color. 
+placeholder for minigame\:(Paint–corpse overlay interface) Turn the dead body around to match the position of the color. 
+join michelleHo center
+michelleHo: When the painting and the body are overlaid, the smears correspond to the color in every area. All of them match— 
+michelleHo: except for the handkerchief.
+leave --All--
+place holder\: (The handkerchief) Originally white, bathed in blood, the handkerchief has a deep blue smear. 
+# (The handkerchief) Originally white, bathed in blood, the handkerchief has a deep blue smear. 
+join michelleHo center
+michelleHo: It has a blue smear. If it had simply been tucked inside the suit pocket the whole time, it should have picked up other colors from the painting, not just the blue area in the upper left.
+michelleHo: The handkerchief was once pressed against the blue upper-left part of the painting.
+leave --All--
+- search complete
+# search complete
+join michelleHo center
+michelleHo (fear): I have a horrifying idea. There are still some unconnected points, but it looks like we should talk to the person who moved the paintings.
+update michelleHo left
+join baiLiu right
+baiLiu: Ah… that painting… 
+michelleHo (default): Did you move this painting? 
+baiLiu: No. I’ve never seen it in person. 
+michelleHo (default): You are in charge of handling and moving artworks. How could you not know this painting? 
+baiLiu: I really haven’t seen it. When I was moving out the works from the last exhibition, this painting wasn’t in the gallery.
+leave --All--
+join drDamrongrat (happy) center
+drDamrongrat: Michelle, there’s no need to push him so hard. Many Fork Worge paintings always look similar to each other.
+leave --All--
+join michelleHo (angry) left
+join baiLiu right
+michelleHo (angry): Auntie Damrongrat. He is a thief. You should not cover him up anymore.
+michelleHo (default): Tell me, why did you have that surprised look when I mentioned that painting to you? 
+baiLiu: …I mean, I’m surprised I've never seen this painting in the gallery. It appears on the exhibition poster, but until just now, I had not seen it in the gallery at all.
+police: What?? Explain clearly what happened!
+baiLiu: What do you want to know?
+michelleHo (fear): For some reason, he is staring at me instead of the police. But I will take this opportunity anyway.
+leave --All--
+label BaiChoise (Choise)
+if {BaiChoise} >= 2.0:
+	- That's it.
+		jump BaiChoiseEnd
+- What did you do this afternoon?
+	set {BaiChoise} += 1.0
+	join baiLiu center
+	baiLiu: At 5\:05 p.m. I was finishing up the exhibition prep. Along with the other staff, I loaded the last works from the previous exhibition into the truck. All the pieces had been packed over the last few days.
+	baiLiu: We have a larger warehouse about a fifteen-minute drive from the museum, where the artworks are more secure. Dr. Damrongrat went with us. We got back at about 5\:55.
+	baiLiu: What else do you want to know?
+	leave --All--
+	jump BaiChoise
+- How do you pack these works?
+	set {BaiChoise} += 1.0
+	join baiLiu center
+	baiLiu: The standard packing procedure is\: first cover with a layer of tracing paper, then wrap it in plastic film, then add moving blankets on the outside, and finally secure everything tightly with cargo straps.
+	baiLiu: Sometimes we use packing foams and crates, but this time these are not used, because we are not moving this work over a long distance, and they are supposed to be very sturdy themselves.
+	baiLiu: What else do you want to know?
+	leave --All--
+	jump BaiChoise
+label BaiChoiseEnd
+join michelleHo left
+join baiLiu right
+michelleHo: I don’t have questions anymore. But that makes something very strange. 
+baiLiu: What do you mean?
+michelleHo: You said you were transporting the artworks to the warehouse, so why are the artworks still in the truck?
+baiLiu: That’s because Dr. Damrongrat said she had made a mistake. One artwork was not from the previous exhibition, but this one. So she told us to rush back.
+baiLiu: She was … panicking and suddenly told me to stop the truck. I thought we were in an accident and slammed the brakes.
+baiLiu: Because guests for the opening would start arriving around 5\:30, Dr. Damrongrat was very nervous about whether we could make it. So I drove back as fast as I could. I assumed the piece we got wrong was the one on the poster, since I never actually saw it.
+michelleHo (fear): So it really is that painting. I have had a feeling the victim was once pasted onto this painting…
+leave baiLiu
+join camilleSilavongHoward right
+camilleSilavongHoward (angry): What??
+michelleHo (default): I think I gradually understand what actually happened. Look at this painting. The colors on it match the paint on the victim’s body at every angle. The victim was wrapped in this painting.
+police: But the most important thing is missing.
+michelleHo: What is that?
+police: Bloodstains, of course. There is no trace of the head wound on the painting. Can you find where the blood from the head wound is on the painting?
+leave --All--
+# matching game
+placeholder for maching game for the actual piece and poster
+join michelleHo center
+michelleHo: Look at the purple area here. This part does not match the poster. I guess this part was originally the color of blood, and the murderer tried to disguise it by painting over it.
+michelleHo: Unfortunately, the job was clumsy. This blue section, for example, clearly does not match.
+michelleHo: This is just basic color theory\: blue plus red makes purple. Red, naturally, is the color of blood.
+michelleHo: The murderer simply used too much blue paint.
+police: But if the goal was to cover it up, wouldn’t it make more sense to just paint purple straight on?
+michelleHo (fear): Hmmm…I underestimated the murderer. Even a non-professional like you knows how to use purple. How could the murderer not know that?
+police: I should have arrested you on the spot earlier…
+michelleHo (default): The murderer could not simply mix the blood and paint together. One is oil-based, the other is water-based.
+michelleHo: In fact, when blood splashes on an oil painting, blood can usually be wiped away quite easily. Oil repels water.
+michelleHo (fear): I’m sure the murderer can wipe the blood off…
+michelleHo (default): Ah. Now I see.
+police: Then explain.
+leave --All--
+- diabetes medication
+#  (points at the diabetes medication) 
+join michelleHo center
+michelleHo (default): The murderer tried to wipe the blood off with a handkerchief and failed, because Howard’s blood was diabetic, thick with lipids and glucose.
+michelleHo: A lot of red residue remained. So the murderer resorted to adding blue paint to blend the color closer to the original purple.
+michelleHo: Unfortunately for them, blood darkens over time and turns nearly black. So the purple gradually faded into a deep blue.
+michelleHo: So this painting definitely wrapped the victim, 100%.
+police: But the painting was framed. How could it “wrap a corpse”?
+michelleHo: Anyone who has painted in oils knows that canvases are nailed to wooden stretchers. If you remove the nails, the canvas becomes a flexible sheet that can wrap anything.
+michelleHo (fear): I already felt something was wrong earlier. Every cargo strap in the truck was in use except for one strap slot that wasn’t holding anything.
+michelleHo (default): Combined with Bai’s testimony, it seems likely that this empty slot had been used to tie down a rolled-up painting—the one that wrapped the body.
+leave --All--
+join baiLiu center
+baiLiu: You’re right. That empty slot was for the misidentified painting. But I never unframed a painting. When I first saw it, it was already wrapped.
+baiLiu: Also, I do remember strapping down all the artwork properly.
+leave --All--
+police: But how many words are accountable from your mouth? Any of you?
+police: I  have heard enough of your testimony. But we are yet to find the murderer. I need to take all of you to the station.
+join michelleHo center
+michelleHo (default): There is no need. Officer. The murder is very obvious.
+michelleHo (fear): I lied, I just don’t want to be taken to the station. I really want to taste this museum’s Fork Worge themed special dining, and I need my beauty sleep in one and a half hours.
+michelleHo (fear): But I guess I have collected enough thoughts…
+leave --All--
+label Thoughts
+# Thoughts
+- Camille
+	michelleHo: Does she have a motive? Yes, she could kill her husband for the inheritance.
+	michelleHo: But she has an alliby. She was with museum staff all the time.
+	jump Thoughts
+- Bai
+	michelleHo: Does he have a motive? Maybe? He hates all capitalists.
+	michelleHo: But he has an alliby. He was with Dr.Damrongrat, then was with me.
+	jump Thoughts
+- Dr.Damrongrat
+	michelleHo: Does she have a motive? Not that I know of.
+	michelleHo: And she has an alliby. She was with Bai.
+	michelleHo: But she was alone when she picked up the phone. When we were drinking apple cider together.
+	jump Thoughts
+- Allison
+	michelleHo: Does she have a motive? Maybe? If she is the mistress. If I have to date this uneasy person and work for him, I’d kill him.
+	michelleHo: But she has an alliby. She was not in the museum untill the incident happened. The gate security registered every visitor tonight.
+	jump Thoughts
+- Identify the murderer.
+	jump Identify the murderer
+# Identify the murderer
+label Identify the murderer
+- Allison Tan
+	michelleHo: That doesn't make sense.
+	jump Identify the murderer
+- Bai Liu
+	michelleHo: That doesn't make sense.
+	jump Identify the murderer
+- Camille Howard
+	michelleHo: That doesn't make sense.
+	jump Identify the murderer
+- Dr. Damrongrat
+	jump MurdererDr
+- Myself.
+	michelleHo: Yeah, yeah. I am capable of killing him.
+	michelleHo: Are you kidding me? Think twice!
+	jump Identify the murderer
+label MurdererDr
+join michelleHo center
+michelleHo: The murderer understands the chemistry of oil and water. They carefully destroyed only those works whose authenticity was uncertain. And before Bai came to move the paintings, they were alone in the special exhibition room.
+michelleHo: That person must be an expert deeply familiar with every detail of this exhibition.
+michelleHo (fear): Auntie Damrongrat... I hate to say it, but you're the murderer.
+leave --All--
+join drDamrongrat (script) center
+drDamrongrat: Michelle, your deduction is impressive. But there is one thing I would like to inquire. Howard died at 5\:30. We left at about 5\:05, remember?
+drDamrongrat (happy): When we came back, we ran right into you. Have you forgotten?
+update drDamrongrat (happy) left
+join michelleHo (fear) right
+michelleHo: Damn. If that’s true, Howard must have died before 5\:05.
+michelleHo (default): But all the evidence points to you. You were in charge of the exhibition layout. You knew every single piece.
+michelleHo: Mistaking the poster painting for part of the previous exhibition and sending it off with the rest is completely unrealistic. You could not have made such an obvious mistake.
+drDamrongrat (script): That was my fault, and it has nothing to do with the case. The fact remains that I could not have killed Howard.
+drDamrongrat (happy): Are you saying Howard died once before 5\:05 and then died again at 5\:30?
+drDamrongrat: Truth is usually not as complicated as you want it to be, Michelle.
+michelleHo (fear): Died once, then died again…
+michelleHo (fear): There must still be evidence I have clearly examined. I need to look back again.
+placeholder for sedatives.
+# (points at the sedatives)
+michelleHo (default): I understand now. He really did “die” once before 5\:05.
+drDamrongrat (fear): You must have looked at too much of Fork Worge’s work. His works sometimes make audiences delusional.
+michelleHo (default): He said he felt unwell and lay down in the lounge. He “died” there, didn’t he? Or, to be precise, he lost consciousness.
+michelleHo: We have always assumed Howard was wrapped in the painting after he died. But in reality, at 5\:05, he was not dead yet, just unconscious. Then you, Auntie, wrapped him in the painting in the special exhibition room, disguised him as a piece of cargo.
+michelleHo: Bai, not knowing any of this, loaded the “cargo” containing Howard onto the truck. On the way, Howard was killed. If they had gone straight to the warehouse, the body would eventually be discovered.
+michelleHo: So you had Bai unknowingly bring the corpse back.
+leave michelleHo
+join baiLiu right
+baiLiu: !
+leave baiLiu
+update drDamrongrat center
+drDamrongrat (fear): Michelle, your imagination has grown very wild since graduating from art school. Imagination is a valuable skill in the art world.
+drDamrongrat (fear): But imagination cannot replace reality. I was in the truck with Bai the whole time. I had no chance to kill Howard.
+police: Could the two of you be accomplices?
+drDamrongrat (happy): (Glares at the officer.)
+update drDamrongrat left
+join michelleHo right
+michelleHo (default): That’s impossible. If Bai were an accomplice, there would be no need to bring the corpse back. The two of them could have just dumped the body in the ocean along the way.
+drDamrongrat (happy): Exactly. Because neither of us is the murderer. There is no way we killed Howard.
+drDamrongrat: As of now, everyone has an alibi, the murder weapon is unknown, and even the actual crime scene is unclear. Michelle, we cannot keep playing detective games with you. Let the professionals handle this.
+leave --All--
+join michelleHo (fear) center
+michelleHo (fear): (So, as long as I cannot clearly state how she killed Howard, she will never admit it.)
+michelleHo (default): ( Bai once said\: “She was … panicking and suddenly told me to stop the truck. I thought we were in an accident and slammed the brakes.” “Also, I do remember strapping down all the artwork properly.”)
+michelleHo (fear): Could it be…
+michelleHo (sad): Auntie Damrongrat, you really get someone else to do the dirty work.
+michelleHo: You swapped Howard’s medication and wrapped him up while he was unconscious.
+michelleHo: When Bai came to move the artworks and tighten the straps, you secretly undid one of them.
+michelleHo (default): Then, on the road, you pretended to be shocked and forced Bai to slam on the brakes. You used the inertia of the moving truck to kill Howard!
+leave --All--
+join camilleSilavongHoward (angry) center
+camilleSilavongHoward: Dr. Damrongrat…How could you?
+camilleSilavongHoward: Are you seriously using the museum property to kill my husband?
+update camilleSilavongHoward left
+join michelleHo right
+michelleHo: After that, you came back to the exhibition room, unrolled the painting, restretched it onto the frame, and left the body at the scene, planning to frame me.
+camilleSilavongHoward (angry): And wrap my husband with his property?
+leave camilleSilavongHoward
+update michelleHo center
+michelleHo: You chose to wrap him in a painting because you knew that blood does not soak into the surface of an oil painting the way it does into other materials.
+michelleHo (sad): But your flawless plan had a gap\: you realized the bloodstains on the painting could not be wiped clean because Howard had diabetes, and his blood was unusually sticky.
+michelleHo (sad): So you rushed to patch the area with paint. That is why the room reeked of turpentine.
+leave --All--
+join allisonTan (angry) left
+join camilleSilavongHoward (angry) right
+allisonTan: So it wasn’t Camille the old witch after all?
+camilleSilavongHoward: Ugh! How dare you!!
+leave --All--
+join drDamrongrat (fear) left
+join michelleHo (default) right
+drDamrongrat (fear): What you’ve described is just conjecture.
+michelleHo: Of course, it is only an inference. I will let the professionals handle it.
+michelleHo: All the police need to do is run a simple test to see whether the blue-black area on the painting contains any blood.
+michelleHo: Then compare the shape of the skull fracture with any hard objects in the truck. And finally, check which of us has previously been prescribed sleeping pills. Then everything will be clear.
+leave michelleHo
+update drDamrongrat center
+[wait time="2.0"]
+drDamrongrat (script): …Sigh…
+drDamrongrat (happy): So you have figured it out, Michelle.
+michelleHo: !
+drDamrongrat: This is… impressive.
+leave drDamrongrat
+join baiLiu center
+baiLiu: Was it really you… Dr. Damrongrat…
+police: Oh boy, this man is heartbroken.
+leave --All--
+join michelleHo (sad) center
+michelleHo: I’ve suspected you for a while. You said earlier that you had “long heard” I would attend.
+michelleHo: But even Camille only found out at the last minute that I was replacing my mom. How did you know in advance? I guess you learned about our conflict through Howard and decided to kill him, then shift the blame onto me.
+michelleHo: Among everyone here, you were the only one without a clear motive. I really did not want to believe you were the murderer.
+michelleHo: Auntie Damrongrat.
+update michelleHo right
+join baiLiu left
+baiLiu: Dr. Damrongrat… Why? You are the only person I respect in this museum.
+leave --All--
+join drDamrongrat (sad) center
+drDamrongrat (sad): My crime is not as perfect as you think. They have… many flaws. Like my career.
+drDamrongrat (sad): I devoted my entire life to researching Fork Worge. I never imagined the biggest collector of his work would be such a… nasty human being.
+drDamrongrat (sad): He deceived me. He once had someone forge a painting.
+drDamrongrat (sad): The forgery was so convincing that I only realized it was fake long afterward…four years after the Catalogue Raisonné was published.
+drDamrongrat: Because that disgraceful forgery, the very one featured on every poster in this museum, was in the catalogue, it sold for an enormous price at auction.
+drDamrongrat (sad): When I confronted him, he used it to threaten me, saying that if this scandal were ever exposed, my academic career would be over. He had me by the throat.
+drDamrongrat: He insisted on placing multiple forgeries in this exhibition to inflate their prices and threatened to reveal the old scandal if I refused.
+drDamrongrat: So I agreed. Living under that kind of blackmail for the rest of my life is torture, but humans eventually habituate to any sort of suffering. I thought I was, too.
+drDamrongrat: But as I am planning everything for this exhibition, I could not bear it anymore.
+drDamrongrat (sad): I have let everyone down. Before, I was merely pursuing my own research, and the torture gradually faded into the lonely journey of research, leading me to believe that I was only letting myself down.
+drDamrongrat (sad): But at this exhibition, all the friends who worked tirelessly alongside me held me in high regard, asking me all sorts of questions. My research has never been so well-received. I have never felt so fulfilled.
+baiLiu: I respect your scholarship as always…
+drDamrongrat (tear): Thank you, Bai. You always do. Yet I know that beneath this immense compliment lies an immense crisis. So, today, with the exhibition about to open, I decided to confront him.
+drDamrongrat (tear): I took down the painting used on the poster, unframed it, and told him I had verified it\: the forgery was too obvious, the audience would notice, and my reputation would be ruined.
+drDamrongrat (tear): He would not listen. He even humiliated me, saying I was already just as ugly and fraudulent as he was.
+drDamrongrat (tear): That is when I decided to kill him. I pretended to run off crying and knocked over the coat rack holding his overcoat. When I fell, I swapped my sleeping pills with the blood pressure medication in his pocket.
+drDamrongrat (tear): As you said, I learned you would be coming today when I was alone with him. I originally intended to frame you for the murder.
+drDamrongrat: But then so many unexpected things happened. Everyone here ended up with a motive.
+drDamrongrat (tear): In the end, it doesn’t matter.
+drDamrongrat: As long as it is not me, as long as the real crime scene—the truck—disappears, I am safe.
+drDamrongrat (tear): Who would have thought you would arrive early, the director would order everyone to stand by, and Bai would be forced to keep the truck here instead of driving it away.
+drDamrongrat: If you had not discovered the clues on the truck, my plan would have succeeded.
+police: I’m sorry, Dr. Damrongrat. You have to go with us.
+leave --All--
+join camilleSilavongHoward (angry) left
+join allisonTan right
+camilleSilavongHoward: Dr. Damrongrat.
+camilleSilavongHoward (script): William always told me you were a reliable ally. So I always enjoyed working with you. I didn’t know he was implying something else. You are the most respected curator I have ever worked with.
+camilleSilavongHoward (angry): If I ever knew he was this shameful, I would have stopped this exhibition…
+camilleSilavongHoward (angry): I would have stopped him.
+camilleSilavongHoward: Please accept my deepest apologies.
+allisonTan (script): I should have stopped him, too.
+allisonTan: I handed in my resignation letter to him at least 30 times, but he never took it seriously. He never took me seriously. He threatened me just like how he threatened you.
+allisonTan: At the end of the day, it’s my fault for not taking my conscience seriously. I helped him do too much dirty work.
+allisonTan: I will try my best to bear witness for you.
+camilleSilavongHoward (angry): My divorce lawyer also deals with murder cases.
+leave --All--
+join drDamrongrat (relief) center
+drDamrongrat (relief): ….(on cuff)
+drDamrongrat (relief): Well. Your lives carry on. I, too, can finally settle down for a while. Perhaps for a lifetime—who knows?
+michelleHo: Auntie Damrongrat smile with a huge relief.
+drDamrongrat (relief): Michelle, tell your mom I said hi.
+drDamrongrat (relief): And tell her how clever and blessed you are. You truly are the chosen one.
+leave drDamrongrat
+join michelleHo (sad) center
+michelleHo (sad): I never thought I was the chosen one.
+[wait time="1.0"]
+leave --All--
+[background arg="res://style/ending.png" fade="0.0"]
+[wait time="10.0"]

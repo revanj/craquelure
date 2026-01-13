@@ -1,0 +1,25 @@
+[gd_scene load_steps=2 format=3 uid="uid://bg66a560s3q4c"]
+
+[ext_resource type="Script" uid="uid://d0umivahgt8d2" path="res://530_museumgate.gd" id="2_0e48y"]
+
+[node name="main" type="Control"]
+layout_mode = 3
+anchor_right = 1.031
+anchor_bottom = 0.944
+offset_left = 54.0
+offset_top = 23.0
+offset_right = 54.48
+offset_bottom = 151.48
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="game" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 1863.0
+offset_bottom = 1065.0
+script = ExtResource("2_0e48y")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_right = 1863.0
+offset_bottom = 1065.0

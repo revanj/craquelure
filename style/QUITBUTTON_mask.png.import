@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://d5w8vybhest4"
+path="res://.godot/imported/QUITBUTTON_mask.png-9a81e9ce6da7ec2db0c0e1bd00ed50cd.res"
+
+[deps]
+
+source_file="res://style/QUITBUTTON_mask.png"
+dest_files=["res://.godot/imported/QUITBUTTON_mask.png-9a81e9ce6da7ec2db0c0e1bd00ed50cd.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

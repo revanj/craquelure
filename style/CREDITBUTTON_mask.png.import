@@ -1,0 +1,16 @@
+[remap]
+
+importer="bitmap"
+type="BitMap"
+uid="uid://bpjxdb7bkp7fk"
+path="res://.godot/imported/CREDITBUTTON_mask.png-a7739e657b04c16cb1e9cea60a88baf4.res"
+
+[deps]
+
+source_file="res://style/CREDITBUTTON_mask.png"
+dest_files=["res://.godot/imported/CREDITBUTTON_mask.png-a7739e657b04c16cb1e9cea60a88baf4.res"]
+
+[params]
+
+create_from=1
+threshold=0.5

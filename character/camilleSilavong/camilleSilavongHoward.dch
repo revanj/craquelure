@@ -1,0 +1,42 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0.646484, 0.0252533, 0.309175, 1),
+&"custom_info": {
+"prefix": "",
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "",
+"suffix": ""
+},
+&"default_portrait": "script",
+&"description": "Museum Director, wife of William Howard.
+“Our Museum collects the relics of five hundred dead artists. I collect the fortunes of five dead ex-husbands.”
+",
+&"display_name": "Camille Howard",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"angry": {
+"export_overrides": {
+"image": "\"res://character/camilleSilavong/camilleHowardAngry.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"script": {
+"export_overrides": {
+"image": "\"res://character/camilleSilavong/camilleHoward.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

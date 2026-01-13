@@ -1,0 +1,77 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0.448288, 0.183594, 1, 1),
+&"custom_info": {
+"prefix": "",
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "",
+"suffix": ""
+},
+&"default_portrait": "script",
+&"description": "The curator and art historian of Fork Worge.
+“I may have edited the authoritative Catalogue Raisonné, but my story refuses to be contained by a single book.”",
+&"display_name": "Dr. Damrongrat",
+&"mirror": false,
+&"nicknames": [""],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"fear": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drfear.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"happy": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drHappy.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"relief": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drtsrelief.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"sad": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drtsad.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"script": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drDamrongrat.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+},
+"tear": {
+"export_overrides": {
+"image": "\"res://character/drDamrongrat/drtear.png\""
+},
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

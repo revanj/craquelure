@@ -1,0 +1,67 @@
+[gd_scene load_steps=11 format=3 uid="uid://bfrmss12jfbrf"]
+
+[ext_resource type="Script" uid="uid://byuoulyapc4mb" path="res://script/title_screen.gd" id="1_jqemp"]
+[ext_resource type="Texture2D" uid="uid://dq1locrq8j0o0" path="res://style/title.png" id="1_v6p8y"]
+[ext_resource type="Texture2D" uid="uid://djf0jwuvxqgb2" path="res://style/CREDITBUTTON.png" id="2_tpml5"]
+[ext_resource type="Texture2D" uid="uid://bh8gsoysis8al" path="res://style/QUITBUTTON.png" id="3_jqemp"]
+[ext_resource type="Texture2D" uid="uid://bot8u4p5526jp" path="res://style/LOADBUTTON.png" id="4_013yr"]
+[ext_resource type="Texture2D" uid="uid://be580rfowukhf" path="res://style/STARTBUTTON.png" id="5_8vmu4"]
+[ext_resource type="BitMap" uid="uid://d5w8vybhest4" path="res://style/QUITBUTTON_mask.png" id="6_8vmu4"]
+[ext_resource type="BitMap" uid="uid://bpjxdb7bkp7fk" path="res://style/CREDITBUTTON_mask.png" id="6_rhgbh"]
+[ext_resource type="Texture2D" uid="uid://c0ibhntlf25k3" path="res://style/hand.png" id="6_xfn3p"]
+[ext_resource type="BitMap" uid="uid://bsxvdcbrgm4fe" path="res://style/STARTBUTTON_mask.png" id="9_xfn3p"]
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_jqemp")
+
+[node name="Back" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("1_v6p8y")
+
+[node name="Hand" type="TextureRect" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource("6_xfn3p")
+
+[node name="LoadButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture_normal = ExtResource("4_013yr")
+
+[node name="CreditButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture_normal = ExtResource("2_tpml5")
+texture_click_mask = ExtResource("6_rhgbh")
+
+[node name="QuitButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture_normal = ExtResource("3_jqemp")
+texture_click_mask = ExtResource("6_8vmu4")
+
+[node name="StartButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture_normal = ExtResource("5_8vmu4")
+texture_click_mask = ExtResource("9_xfn3p")
+
+[connection signal="pressed" from="CreditButton" to="." method="_on_credit_button_pressed"]
+[connection signal="pressed" from="QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
